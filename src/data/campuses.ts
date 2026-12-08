@@ -122,8 +122,7 @@ export const campuses: Campus[] = [
     group: img("biola-group.jpg"),
     instagram: "https://www.instagram.com/biolakcm/",
     cores: [
-      { name: "Hannah Chai", role: "President", photo: core("biola/hannah-chai-president.jpg") },
-      { name: "Vincent Salido", role: "Missions", photo: core("biola/vincent-salido-missions.jpg") },
+      { name: "Vincent Salido", role: "President", photo: core("biola/vincent-salido-missions.jpg") },
       { name: "Paul Yoo", role: "Inreach", photo: core("biola/paul-yoo-inreach.jpg") },
       { name: "Kaitlyn Wong", role: "Outreach", photo: core("biola/kaitlyn-wong-outreach.jpg") },
       { name: "Hyeri Choi", role: "Small Group", photo: core("biola/hyeri-choi-small-group.jpg") },
