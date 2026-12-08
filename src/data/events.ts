@@ -83,6 +83,8 @@ export const events: KcmEvent[] = [
     location: "Camp Maranatha",
     category: "conference",
     logo: "/images/events/wintercon.png",
+    feature: "/images/events/wintercon-2026-feature.png",
+    link: "https://forms.gle/9B6t6byKZQreXuj76",
     description: "KCM's flagship winter conference — three days of teaching, worship, and community.",
   },
   {
